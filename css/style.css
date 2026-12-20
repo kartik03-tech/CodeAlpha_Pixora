@@ -1229,3 +1229,23 @@ footer p, footer > span {
         padding: 28px 22px;
     }
 }
+
+
+
+/* PIXORA BRAND LOGO */
+.logo .pixora-logo {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+footer .logo .pixora-logo {
+    width: 155px;
+}
+
+@media (max-width: 600px) {
+    .logo .pixora-logo {
+        width: 145px;
+    }
+}
