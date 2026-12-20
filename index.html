@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pixora is a premium visual discovery and photography gallery.">
+    <meta name="theme-color" content="#101010">
+    <title>Pixora — Discover Visual Stories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">PIXORA<span>.</span></a>
+
+    <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#gallery">Explore</a>
+        <a href="#collectionsSection">Collections</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☀</button>
+        <button class="icon-btn mobile-menu" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <a href="#gallery" class="nav-cta">Explore Gallery ↗</a>
+    </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow"><span class="live-dot"></span> THE WORLD THROUGH A LENS</span>
+        <h1>Every picture<br>tells a <span>story.</span></h1>
+        <p>Discover extraordinary moments, breathtaking places and creative perspectives from around the world.</p>
+        <div class="hero-buttons">
+            <a href="#gallery" class="primary-btn">Explore Collection ↗</a>
+            <button class="secondary-btn" id="randomBtn">✦ Surprise Me</button>
+        </div>
+        <div class="hero-stats">
+            <div><strong>12+</strong><span>Curated Photos</span></div>
+            <div><strong>05</strong><span>Categories</span></div>
+            <div><strong>∞</strong><span>Inspiration</span></div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000&q=85" alt="Beautiful mountain landscape">
+        <div class="floating-label">
+            <span>✦ FEATURED COLLECTION</span>
+            <strong>Nature's Poetry</strong>
+            <small>Captured in the wild</small>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section" id="gallery">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">CURATED VISUAL EXPERIENCES</span>
+            <h2>Explore the <span>Gallery.</span></h2>
+            <p>Find inspiration in every frame.</p>
+        </div>
+        <div class="gallery-count" id="galleryCount">12 PHOTOGRAPHS</div>
+    </div>
+
+    <div class="toolbar">
+        <div class="categories" id="categories">
+            <button class="category active" data-category="All">All Photos</button>
+            <button class="category" data-category="Nature">Nature</button>
+            <button class="category" data-category="Architecture">Architecture</button>
+            <button class="category" data-category="Travel">Travel</button>
+            <button class="category" data-category="Technology">Technology</button>
+            <button class="category" data-category="Lifestyle">Lifestyle</button>
+            <button class="category" data-category="Favourites">♥ Favourites</button>
+        </div>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="search" id="searchInput" placeholder="Search photographs..." aria-label="Search photographs">
+            <button id="clearSearch" aria-label="Clear search">×</button>
+        </div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+
+    <div class="empty-state hidden" id="emptyState">
+        <div>◌</div>
+        <h3>No photographs found</h3>
+        <p>Try another search or category.</p>
+        <button class="primary-btn" id="resetGallery">View All Photos</button>
+    </div>
+</section>
+
+
+<section class="collections-section" id="collectionsSection">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">YOUR PERSONAL LIBRARY</span>
+            <h2>Your <span>Collections.</span></h2>
+            <p>Organise the photographs that inspire you.</p>
+        </div>
+        <div class="gallery-count" id="collectionCount">0 COLLECTIONS</div>
+    </div>
+
+    <form class="collection-create" id="collectionForm">
+        <input type="text" id="collectionName"
+               placeholder="Name your new collection..."
+               maxlength="40" required>
+        <button type="submit" class="primary-btn">+ Create Collection</button>
+    </form>
+
+    <div class="collections-grid" id="collectionsGrid"></div>
+
+    <div class="collection-view hidden" id="collectionView">
+        <div class="collection-view-heading">
+            <div>
+                <span class="eyebrow">COLLECTION PHOTOGRAPHS</span>
+                <h3 id="collectionViewTitle"></h3>
+            </div>
+            <button type="button" class="secondary-btn" id="closeCollectionView">
+                Close Collection ×
+            </button>
+        </div>
+        <div class="collection-photos" id="collectionPhotos"></div>
+    </div>
+</section>
+
+<section class="about-section" id="about">
+    <div class="about-decoration">P.</div>
+    <div>
+        <span class="eyebrow">ABOUT PIXORA</span>
+        <h2>Beauty is everywhere.<br><span>Look closer.</span></h2>
+    </div>
+    <p>Pixora is a curated visual space celebrating photography, creativity and the art of seeing the world differently. Every photograph captures a moment worth remembering.</p>
+</section>
+
+<section class="newsletter">
+    <span class="eyebrow">A LITTLE INSPIRATION</span>
+    <h2>Keep discovering<br><span>something beautiful.</span></h2>
+    <p>Explore new perspectives, one photograph at a time.</p>
+    <a href="#gallery" class="primary-btn">Discover More ↗</a>
+</section>
+</main>
+
+<footer>
+    <a href="#" class="logo">PIXORA<span>.</span></a>
+    <p>Designed with creativity. Built with passion.</p>
+    <span>© <span id="year"></span> Pixora. All rights reserved.</span>
+</footer>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="closeLightbox" aria-label="Close image viewer">×</button>
+    <button class="lightbox-nav prev" id="prevImage" aria-label="Previous image">‹</button>
+
+    <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImage">
+        <div class="lightbox-info">
+            <div>
+                <span id="lightboxCategory"></span>
+                <h3 id="lightboxTitle"></h3>
+            </div>
+            <div class="lightbox-actions">
+                <button id="lightboxFav" aria-label="Add to favourites">♡</button>
+                <a id="downloadImage" href="#" target="_blank" rel="noopener">↓ Download</a>
+            </div>
+        </div>
+    </div>
+
+    <button class="lightbox-nav next" id="nextImage" aria-label="Next image">›</button>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
